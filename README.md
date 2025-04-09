@@ -9,5 +9,4 @@ Join us on [Discord](https://discord.gg/5jXFw3RAax)<br>
 
 *Made by :* <br>
   *- Whykioh* <br>
-  *- Nahyox* <br>
   *- Caplom*
